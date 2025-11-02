@@ -8,12 +8,12 @@ export default defineConfig({
     react(),
     VitePWA({
       manifest: {
-        name: "react-wow",
-        short_name: "wow",
+        name: "react-pwa-sample",
+        short_name: "react-pwa",
         start_url: "/",
         display: "standalone",
         background_color: "#ffffff",
-        theme_color: "#9fb910ff",
+        theme_color: "#aebe17ff",
         lang: "en",
         scope: "/",
         icons: [
@@ -42,4 +42,8 @@ export default defineConfig({
       },
     }),
   ],
+  preview: {
+    port: 3211,
+    open: true,
+  },
 });
