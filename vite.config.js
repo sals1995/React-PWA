@@ -12,8 +12,8 @@ export default defineConfig({
         short_name: "react-pwa",
         start_url: "/",
         display: "standalone",
-        background_color: "#ffffff",
-        theme_color: "#aebe17ff",
+        background_color: "#4f17caff",
+        theme_color: "#42b883",
         lang: "en",
         scope: "/",
         icons: [
@@ -42,8 +42,4 @@ export default defineConfig({
       },
     }),
   ],
-  preview: {
-    port: 3211,
-    open: true,
-  },
 });
